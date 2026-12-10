@@ -39,6 +39,8 @@ def main():
         criar_tarefa("Revisar lógica de programação", date(2026, 12, 4)),
     ]
     tarefas[0]["concluida"] = True
+    tarefas[1]["concluida"] = True
+    tarefas[2]["concluida"] = True
 
     print("Resumo:", resumo(tarefas))
     print("\nPendentes:")

@@ -52,6 +52,7 @@ def main():
     adicionar(tarefas, "Criar o repositório taskflow no GitHub")
     adicionar(tarefas, "Fazer o primeiro commit")
     concluir(tarefas, "Instalar o Python e o VS Code")
+    concluir(tarefas, "Criar o repositório taskflow no GitHub")
 
     print("Minhas tarefas:")
     listar(tarefas)

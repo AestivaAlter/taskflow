@@ -46,6 +46,8 @@ def main():
     gerenciador.adicionar("Criar o repositório taskflow", "06/12/2026")
     gerenciador.adicionar("Fazer o primeiro commit")
     gerenciador.concluir("Instalar o Python e o VS Code")
+    gerenciador.concluir("Criar o repositório taskflow")
+    gerenciador.concluir("Fazer o primeiro commit")
 
     print("Minhas tarefas:")
     gerenciador.listar()
