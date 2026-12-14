@@ -47,10 +47,11 @@ def carregar(caminho=ARQUIVO):
 
 
 def main():
-    tarefas = []
-    adicionar(tarefas, "Instalar o Python e o VS Code")
-    adicionar(tarefas, "Criar o repositório taskflow no GitHub")
-    adicionar(tarefas, "Fazer o primeiro commit")
+    tarefas = carregar()
+    if not tarefas:
+        adicionar(tarefas, "Instalar o Python e o VS Code")
+        adicionar(tarefas, "Criar o repositório taskflow no GitHub")
+        adicionar(tarefas, "Fazer o primeiro commit")
     concluir(tarefas, "Instalar o Python e o VS Code")
     concluir(tarefas, "Criar o repositório taskflow no GitHub")
 

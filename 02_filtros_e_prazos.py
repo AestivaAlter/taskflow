@@ -6,7 +6,7 @@ Reaproveita o formato de tarefa do script 1 e acrescenta "prazo".
 
 from datetime import date
 
-HOJE = date(2026, 12, 5)
+HOJE = date.today()
 
 
 def criar_tarefa(titulo, prazo):

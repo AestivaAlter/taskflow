@@ -1,0 +1,14 @@
+[
+  {
+    "titulo": "Instalar o Python e o VS Code",
+    "concluida": true
+  },
+  {
+    "titulo": "Criar o repositório taskflow no GitHub",
+    "concluida": true
+  },
+  {
+    "titulo": "Fazer o primeiro commit",
+    "concluida": false
+  }
+]
