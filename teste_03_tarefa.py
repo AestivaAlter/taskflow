@@ -57,10 +57,22 @@ def test_pendentes_retorna_so_as_nao_concluidas():
     assert len(pendentes) == 1
     assert pendentes[0].titulo == "Tarefa B"
 
+def test_concluidas_retorna_so_as_concluidas():
+    gerenciador = GerenciadorDeTarefas()
+    gerenciador.adicionar("Tarefa A")
+    gerenciador.adicionar("Tarefa B")
+    gerenciador.concluir("Tarefa A")
+    concluidas = gerenciador.concluidas()
+    assert len(concluidas) == 1
+    assert concluidas[0].titulo == "Tarefa A"
+
+
 if __name__ == "__main__":
     test_adicionar_deixa_a_tarefa_pendente()
     test_concluir_marca_a_tarefa()
     test_concluir_tarefa_inexistente_retorna_false()
     test_remover_apaga_a_tarefa()
     test_pendentes_retorna_so_as_nao_concluidas()
-    print("5 testes passaram")
+    test_concluidas_retorna_so_as_concluidas()
+    print("6 testes passaram")
+

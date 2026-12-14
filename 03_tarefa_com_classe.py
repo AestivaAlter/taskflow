@@ -45,6 +45,8 @@ class GerenciadorDeTarefas:
     def pendentes(self):
         return [tarefa for tarefa in self.tarefas if not tarefa.concluida]
 
+    def concluidas(self):
+        return [tarefa for tarefa in self.tarefas if tarefa.concluida]
 
     def listar(self):
         for tarefa in self.tarefas:
