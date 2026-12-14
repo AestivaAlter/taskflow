@@ -48,9 +48,19 @@ def test_remover_apaga_a_tarefa():
     assert gerenciador.remover("Estudar Python 1 hora") is True
     assert len(gerenciador.tarefas) == 0
 
+def test_pendentes_retorna_so_as_nao_concluidas():
+    gerenciador = GerenciadorDeTarefas()
+    gerenciador.adicionar("Tarefa A")
+    gerenciador.adicionar("Tarefa B")
+    gerenciador.concluir("Tarefa A")
+    pendentes = gerenciador.pendentes()
+    assert len(pendentes) == 1
+    assert pendentes[0].titulo == "Tarefa B"
+
 if __name__ == "__main__":
     test_adicionar_deixa_a_tarefa_pendente()
     test_concluir_marca_a_tarefa()
     test_concluir_tarefa_inexistente_retorna_false()
     test_remover_apaga_a_tarefa()
-    print("4 testes passaram.")
+    test_pendentes_retorna_so_as_nao_concluidas()
+    print("5 testes passaram")
