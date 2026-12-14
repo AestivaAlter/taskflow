@@ -35,6 +35,15 @@ class GerenciadorDeTarefas:
                 return True
         return False
 
+
+    def remover(self, titulo):
+        for tarefa in self.tarefas:
+            if tarefa.titulo == titulo:
+                self.tarefas.remove(tarefa)
+                return True
+        return False
+
+
     def listar(self):
         for tarefa in self.tarefas:
             print(tarefa)

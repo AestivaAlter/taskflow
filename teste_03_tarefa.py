@@ -42,9 +42,15 @@ def test_concluir_tarefa_inexistente_retorna_false():
     assert gerenciador.concluir("Tarefa que não existe") is False
     assert gerenciador.tarefas[0].concluida is False
 
+def test_remover_apaga_a_tarefa():
+    gerenciador = GerenciadorDeTarefas()
+    gerenciador.adicionar("Estudar Python 1 hora")
+    assert gerenciador.remover("Estudar Python 1 hora") is True
+    assert len(gerenciador.tarefas) == 0
 
 if __name__ == "__main__":
     test_adicionar_deixa_a_tarefa_pendente()
     test_concluir_marca_a_tarefa()
     test_concluir_tarefa_inexistente_retorna_false()
-    print("3 testes passaram.")
+    test_remover_apaga_a_tarefa()
+    print("4 testes passaram.")
