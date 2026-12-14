@@ -9,7 +9,7 @@ from datetime import date
 HOJE = date.today()
 
 
-def criar_tarefa(titulo, prazo):
+def criar_tarefa(titulo, prazo=None):
     return {"titulo": titulo, "prazo": prazo, "concluida": False}
 
 

@@ -9,9 +9,9 @@ import json
 ARQUIVO = "tarefas.json"
 
 
-def criar_tarefa(titulo):
-    """Cria uma tarefa nova, ainda não concluída."""
-    return {"titulo": titulo, "concluida": False}
+def criar_tarefa(titulo, prazo=None):
+    """Cria uma tarefa nova, ainda não concluída. O prazo é opcional."""
+    return {"titulo": titulo, "prazo": prazo, "concluida": False}
 
 
 def adicionar(tarefas, titulo):
